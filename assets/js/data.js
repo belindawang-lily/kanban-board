@@ -1,11 +1,11 @@
-// 由 sync-feishu-api.mjs 自动同步：2026/11/30 02:27:24
+// 由 sync-feishu-api.mjs 自动同步：2026/12/1 07:03:38
 // 数据来源：飞书开放平台 API（GitHub Actions 自动同步）
 window.KANBAN_DATA = {
   "meta": {
     "campName": "澎π计划AI训练营",
     "cycleStart": "2026-07-15",
     "cycleEnd": "2027-03-31",
-    "syncedAt": "2026/11/30 02:27:24",
+    "syncedAt": "2026/12/1 07:03:38",
     "source": "feishu-api (GitHub Actions)",
     "note": "由 scripts/sync-feishu-api.mjs 从飞书开放平台 API 同步。"
   },
@@ -853,7 +853,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4eOxoX7q",
       "title": "完成技术选型与架构方案",
       "progress": 85,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -863,7 +863,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4eOxoX7q",
       "title": "完成核心功能开发与联调测试",
       "progress": 70,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -913,7 +913,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4ff71mzF",
       "title": "完成技术选型与架构方案",
       "progress": 80,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -923,7 +923,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4ff71mzF",
       "title": "完成核心功能开发与联调测试",
       "progress": 60,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -973,7 +973,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4fHhFCbD",
       "title": "完成技术选型与架构方案",
       "progress": 75,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -983,7 +983,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4fHhFCbD",
       "title": "完成核心功能开发与联调测试",
       "progress": 55,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -1033,7 +1033,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4g9nonVc",
       "title": "完成技术选型与架构方案",
       "progress": 70,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -1043,7 +1043,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4g9nonVc",
       "title": "完成核心功能开发与联调测试",
       "progress": 50,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -1093,7 +1093,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4gD7BTow",
       "title": "完成技术选型与架构方案",
       "progress": 90,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -1103,7 +1103,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4gD7BTow",
       "title": "完成核心功能开发与联调测试",
       "progress": 75,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -1153,7 +1153,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4h4gg6z0",
       "title": "完成技术选型与架构方案",
       "progress": 65,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -1163,7 +1163,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4h4gg6z0",
       "title": "完成核心功能开发与联调测试",
       "progress": 45,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -1213,7 +1213,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4hwTlvaK",
       "title": "完成技术选型与架构方案",
       "progress": 85,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -1223,7 +1223,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4hwTlvaK",
       "title": "完成核心功能开发与联调测试",
       "progress": 70,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -1273,7 +1273,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4hXbkmcF",
       "title": "完成技术选型与架构方案",
       "progress": 60,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -1283,7 +1283,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4hXbkmcF",
       "title": "完成核心功能开发与联调测试",
       "progress": 40,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -1333,7 +1333,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4iqSii73",
       "title": "完成技术选型与架构方案",
       "progress": 80,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -1343,7 +1343,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4iqSii73",
       "title": "完成核心功能开发与联调测试",
       "progress": 65,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -1393,7 +1393,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4iRNsuLE",
       "title": "完成技术选型与架构方案",
       "progress": 75,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -1403,7 +1403,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4iRNsuLE",
       "title": "完成核心功能开发与联调测试",
       "progress": 55,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -1453,7 +1453,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4jlhOxoo",
       "title": "完成技术选型与架构方案",
       "progress": 80,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -1463,7 +1463,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4jlhOxoo",
       "title": "完成核心功能开发与联调测试",
       "progress": 65,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -1513,7 +1513,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4jMH31rt",
       "title": "完成技术选型与架构方案",
       "progress": 55,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-10"
     },
@@ -1523,7 +1523,7 @@ window.KANBAN_DATA = {
       "teamId": "recvsh4jMH31rt",
       "title": "完成核心功能开发与联调测试",
       "progress": 35,
-      "status": "进行中",
+      "status": "有风险",
       "plannedDate": "2026-11-30",
       "updatedAt": "2026-08-12"
     },
@@ -2088,7 +2088,7 @@ window.KANBAN_DATA = {
         {
           "token": "LruSbI65RopJATxp5aAcEonZn8g",
           "name": "广发证券大厦图-2.jpg",
-          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NjNkOGM1NmQwYWM4OWQzY2QwN2UxZWI4NTYyNDhhN2RfZmMzYzI5NWEyOGFlNDg4NDc1NzU3Y2M2YmI1ODAzZGZfSUQ6NzY3NDg5NzYyOTMwMTgwNDMwNl8xNzk1OTc2ODQyOjE3OTYwNjMyNDJfVjM"
+          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGNhOWY4MWVkZDlkNzM0MzdjMDgzZWY0N2U3MmJhYzVfYmRlMDcyMTc1NTBhMmFkMTkxZDRiN2YzNDg0ZWI1MmVfSUQ6NzY3NDg5NzYyOTMwMTgwNDMwNl8xNzk2MDc5ODE2OjE3OTYxNjYyMTZfVjM"
         }
       ],
       "teamParticipantIds": [
@@ -2169,7 +2169,7 @@ window.KANBAN_DATA = {
         {
           "token": "CkfLb6zlgo8odixfUIacogZNnCb",
           "name": "image.png",
-          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZDhiZGFkNDE3NGYzN2E3MDQwMWI4ZDQ4NWVmM2VhM2NfYWYxMjUyNzBlYmQ3YWJlODFhOTVjOGFhY2M0MWQyMzhfSUQ6NzY3NDg5NzgyMjg3NzI0MDYxOF8xNzk1OTc2ODQzOjE3OTYwNjMyNDNfVjM"
+          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjdmYjE4YTFkZTBhZWRmNGE3YWUzZDEyNzM0NzM0NDFfOTBjYjQ1MDJiNjZjMDJjZmY3ZTM0YmJhYmE1Mzc5NWJfSUQ6NzY3NDg5NzgyMjg3NzI0MDYxOF8xNzk2MDc5ODE3OjE3OTYxNjYyMTdfVjM"
         }
       ],
       "teamParticipantIds": [
@@ -2342,7 +2342,7 @@ window.KANBAN_DATA = {
         {
           "token": "HgQkb15yeoe151xIVH0cxPzKnPb",
           "name": "image.png",
-          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=MmU1MDdlYjExNjY2NjQyMmEzNGNiYmViZGFhNjk1YzJfMjUwOGJkNzI0NTg3NWVjZTU2MDAxNWE4ZDIyODQ0YWVfSUQ6NzY3NDg5OTYwMDA3OTM1ODkzMl8xNzk1OTc2ODQ0OjE3OTYwNjMyNDRfVjM"
+          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NDUyOGUzZTIyOTI1NDY5MWQ4Yzg0MWVlNDFkYjA3MTZfZTNkNmUxM2MzNGY0Mzc4NzgzNGM0M2U1YmZhYTczMGVfSUQ6NzY3NDg5OTYwMDA3OTM1ODkzMl8xNzk2MDc5ODE4OjE3OTYxNjYyMThfVjM"
         }
       ],
       "teamParticipantIds": [
