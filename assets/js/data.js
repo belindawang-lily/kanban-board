@@ -1,11 +1,11 @@
-// 由 sync-feishu-api.mjs 自动同步：2026/12/1 07:03:38
+// 由 sync-feishu-api.mjs 自动同步：2026/12/2 15:29:19
 // 数据来源：飞书开放平台 API（GitHub Actions 自动同步）
 window.KANBAN_DATA = {
   "meta": {
     "campName": "澎π计划AI训练营",
     "cycleStart": "2026-07-15",
     "cycleEnd": "2027-03-31",
-    "syncedAt": "2026/12/1 07:03:38",
+    "syncedAt": "2026/12/2 15:29:19",
     "source": "feishu-api (GitHub Actions)",
     "note": "由 scripts/sync-feishu-api.mjs 从飞书开放平台 API 同步。"
   },
@@ -2088,7 +2088,7 @@ window.KANBAN_DATA = {
         {
           "token": "LruSbI65RopJATxp5aAcEonZn8g",
           "name": "广发证券大厦图-2.jpg",
-          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NGNhOWY4MWVkZDlkNzM0MzdjMDgzZWY0N2U3MmJhYzVfYmRlMDcyMTc1NTBhMmFkMTkxZDRiN2YzNDg0ZWI1MmVfSUQ6NzY3NDg5NzYyOTMwMTgwNDMwNl8xNzk2MDc5ODE2OjE3OTYxNjYyMTZfVjM"
+          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=OGEyYzlmNjljMjg5Mzc3MDU4NDljNjA0MjlkMTc5YzVfN2RlNjgyZDI1YjcyZTFjYmZmYjVmOWU3ODE5YTRkNTNfSUQ6NzY3NDg5NzYyOTMwMTgwNDMwNl8xNzk2MTk2NTU2OjE3OTYyODI5NTZfVjM"
         }
       ],
       "teamParticipantIds": [
@@ -2169,7 +2169,7 @@ window.KANBAN_DATA = {
         {
           "token": "CkfLb6zlgo8odixfUIacogZNnCb",
           "name": "image.png",
-          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=ZjdmYjE4YTFkZTBhZWRmNGE3YWUzZDEyNzM0NzM0NDFfOTBjYjQ1MDJiNjZjMDJjZmY3ZTM0YmJhYmE1Mzc5NWJfSUQ6NzY3NDg5NzgyMjg3NzI0MDYxOF8xNzk2MDc5ODE3OjE3OTYxNjYyMTdfVjM"
+          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NTkyNTU4NjUxMDBkNTZiNGZkMTRhZjg1MGExOTRhMDhfOTc5N2ZmMWZkMThlY2JjZmJjNjUzODJjYWE1YWEwNjRfSUQ6NzY3NDg5NzgyMjg3NzI0MDYxOF8xNzk2MTk2NTU4OjE3OTYyODI5NThfVjM"
         }
       ],
       "teamParticipantIds": [
@@ -2342,7 +2342,7 @@ window.KANBAN_DATA = {
         {
           "token": "HgQkb15yeoe151xIVH0cxPzKnPb",
           "name": "image.png",
-          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NDUyOGUzZTIyOTI1NDY5MWQ4Yzg0MWVlNDFkYjA3MTZfZTNkNmUxM2MzNGY0Mzc4NzgzNGM0M2U1YmZhYTczMGVfSUQ6NzY3NDg5OTYwMDA3OTM1ODkzMl8xNzk2MDc5ODE4OjE3OTYxNjYyMThfVjM"
+          "link": "https://internal-api-drive-stream.feishu.cn/space/api/box/stream/download/authcode/?code=NWQ1MDMyYTNhZjIzOWM0Y2EwYmJhODY5ZmMzODU3OGJfZGE0MDUzZTg4NjQyN2FjNmI4ODFlMjM4ZDIwNWI5YmZfSUQ6NzY3NDg5OTYwMDA3OTM1ODkzMl8xNzk2MTk2NTU5OjE3OTYyODI5NTlfVjM"
         }
       ],
       "teamParticipantIds": [
